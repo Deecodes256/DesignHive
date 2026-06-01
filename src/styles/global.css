@@ -1,0 +1,48 @@
+:root {
+  --bg-primary: #020617;
+  --bg-secondary: #0F172A;
+  --surface: rgba(15, 23, 42, 0.55);
+  --border-light: rgba(148, 163, 184, 0.12);
+  --text-primary: #FFFFFF;
+  --text-secondary: #F8FAFC;
+  --accent-light: #BAE6FD;
+  --accent-blue: #2563EB;
+  --accent-blue-hover: #1D4ED8;
+  --error: #EF4444;
+  --radius: 12px;
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle grid */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    linear-gradient(rgba(30, 41, 59, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 41, 59, 0.12) 1px, transparent 1px);
+  background-size: 64px 64px;
+  background-position: -1px -1px;
+  pointer-events: none;
+  z-index: 0;
+}
